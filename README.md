@@ -2,11 +2,11 @@
 
 A small collection of Python utility functions.
 
-## Fuctions
+## Functions
 
 - `greet(name)` — returns a personalized greeting
 - `add(a, b)` — returns the sum of two numbers
-- `is_palindrome(s)` — checks wether a string is a palindrome
+- `is_palindrome(s)` — checks whether a string is a palindrome
 
 ## Usage
 
@@ -18,6 +18,6 @@ print(add(2, 3))             # 5
 print(is_palindrome("racecar"))  # True
 ```
 
-## Instalation
+## Installation
 
 No dependencies required. Just clone and run.
